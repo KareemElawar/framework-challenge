@@ -6,22 +6,42 @@
     <meta name="color-scheme" content="light dark">
     <link rel="icon" type="image/x-icon" href="Images/Logo.png">
     <title>Single Page App</title>
+
+    <!-- Tailwind CSS framework -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: "var(--color-dark)",
+                        light: "var(--color-light)",
+                        accent: "var(--color-accent)",
+                        muted: "var(--color-muted)"
+                    },
+                    fontFamily: {
+                        main: ["Verdana", "Geneva", "sans-serif"]
+                    }
+                }
+            }
+        };
+    </script>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="grid min-h-screen m-0 p-0 bg-dark text-light font-main">
 
-    <header>
-
+    <header class="flex flex-col items-center pt-[104px] text-center">
+        <img class="logo block w-[218px] h-[218px]" src="Images/Group_1.png" width="218" height="218" alt="Sad Reddit alien logo">
+        <h1 class="broke-text -mt-4 text-3xl font-bold">You Broke Reddit</h1>
     </header>
 
-    <main>
-
+    <main class="flex flex-col items-center content-start px-4 pt-32">
+        <section id="error" class="w-full max-w-xl text-center">
+            <h2 class="error-title m-0 text-5xl font-bold leading-[0.97]">
+                404<br>Page not found
+            </h2>
+            <a class="btn" href="#"><span>Explore Reddit Communities</span></a>
+        </section>
     </main>
-
-    <!-- Footer Section -->
-    <footer>
-        <p>&copy; Footer.</p>
-    </footer>
 
 </body>
 </html>
